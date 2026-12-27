@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Little Cloud of Comfort ☁️💛</title>
+<style>
+  :root{--sky:#bfeaff;--deep:#438bb5;--butter:#fff0a8;--cream:#fffdf3;--pink:#ffdce8}
+  *{box-sizing:border-box}
+  body{margin:0;min-height:100vh;font-family:"Trebuchet MS",system-ui,sans-serif;color:#426b83;
+    background:linear-gradient(145deg,#dff6ff 0%,var(--sky) 48%,#fff3c4 100%);overflow-x:hidden}
+  .sky{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+  .cloud{position:absolute;font-size:clamp(42px,8vw,85px);opacity:.62;animation:drift 24s linear infinite}
+  .c1{top:8%;left:-15%;animation-duration:30s}.c2{top:30%;left:-20%;animation-duration:38s;animation-delay:-12s}
+  .c3{top:72%;left:-18%;animation-duration:34s;animation-delay:-21s}
+  .sparkle{position:absolute;animation:twinkle 2.8s ease-in-out infinite alternate}
+  @keyframes drift{to{transform:translateX(125vw)}}
+  @keyframes twinkle{from{opacity:.25;transform:scale(.75) rotate(0)}to{opacity:1;transform:scale(1.2) rotate(18deg)}}
+  main{position:relative;z-index:1;width:min(900px,92%);margin:0 auto;padding:38px 0 55px}
+  .hero{text-align:center;padding:28px 14px 22px}
+  .tag{display:inline-block;background:#ffffffb8;border:1px solid #fff;border-radius:99px;padding:8px 15px;font-size:.88rem}
+  h1{font-size:clamp(2.2rem,7vw,4.5rem);line-height:1.04;margin:20px 0 12px;color:#367da7;text-shadow:2px 3px 0 #fff}
+  .hero p{font-size:1.08rem;max-width:570px;margin:0 auto;line-height:1.7}
+  .sticker-row{font-size:2rem;letter-spacing:7px;margin:20px 0}
+  .card{background:#ffffffd9;border:2px solid #fff;border-radius:28px;padding:clamp(20px,5vw,38px);
+    box-shadow:0 14px 35px #5b9dc526;margin:20px 0;backdrop-filter:blur(8px)}
+  h2{color:#438bb5;margin:0 0 15px;font-size:1.55rem}
+  .letter{font-size:1.06rem;line-height:1.95;white-space:pre-line}
+  .highlight{background:linear-gradient(transparent 58%,var(--butter) 58%);font-weight:700}
+  .hug-area{text-align:center}
+  .hug{border:0;border-radius:999px;background:var(--butter);color:#6e704b;font-weight:800;font-size:1.08rem;
+    padding:16px 25px;box-shadow:0 6px 0 #e8d77c;cursor:pointer;transition:.2s}
+  .hug:hover{transform:translateY(-3px) rotate(-1deg)}
+  .hug:active{transform:translateY(3px);box-shadow:0 2px 0 #e8d77c}
+  #hugMessage{min-height:54px;margin:18px auto 0;max-width:560px;line-height:1.7;font-size:1.08rem}
+  .comfort{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+  .comfort div{background:#f1fbff;border:1px dashed #9ed8f1;border-radius:20px;padding:16px;text-align:center;line-height:1.5}
+  .comfort b{display:block;margin-bottom:5px}
+  footer{text-align:center;padding:15px;font-size:.95rem}
+  .floating{position:fixed;bottom:-40px;z-index:2;pointer-events:none;animation:floatUp 6s linear forwards;font-size:25px}
+  @keyframes floatUp{to{transform:translateY(-110vh) rotate(25deg);opacity:0}}
+  @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="sky" aria-hidden="true">
+  <span class="cloud c1">☁️</span><span class="cloud c2">☁️</span><span class="cloud c3">☁️</span>
+  <span class="sparkle" style="top:15%;left:18%">✨</span><span class="sparkle" style="top:48%;right:12%;animation-delay:.8s">⭐</span>
+  <span class="sparkle" style="top:82%;left:12%;animation-delay:1.3s">💛</span>
+</div>
+<main>
+  <header class="hero">
+    <span class="tag">A tiny care package, sent with all my love 🌼</span>
+    <h1>Hey, my sunshine! ☀️</h1>
+    <p>I may be far away right now, but I hope this little sky-blue corner feels like a soft blanket, a warm cup of comfort and a big hug from me. 💛</p>
+    <div class="sticker-row">🧸 ☁️ 🐣 🌷 🫧</div>
+  </header>
+
+  <section class="card hug-area">
+    <h2>Sending you a squishy virtual hug! 🫂</h2>
+    <p>Tap the button whenever you need a little extra warmth.</p>
+    <button class="hug" id="hugButton">Open your hug 💛</button>
+    <div id="hugMessage" aria-live="polite">A very gentle, very cosy hug is waiting right here. 🧸</div>
+  </section>
+
+  <section class="card">
+    <h2>A little letter for you 💌</h2>
+    <div class="letter">Agaaa Athhh, mazhya chhotya sunshine! 🥺💛
+
+Aaj periods mule thoda त्रास hot asel na? I wish mi atta tujhya javal asto. Tula ek soft blanket madhe wrap kela asta, tujhya sathi garam paani kiwa je hava te aanla asta, ani shantpane tujhya sobat baslo asto.
+
+Mi lamb aahe, pan majha prem ani kalji tujhya sobat aahe. Aaj kahi karaycha pressure nako gheus. Rest ghe, comfortable raha, ani swatachi kalji ghe. Tula bolaycha asel tar mi aahe; shant basaycha asel tari te pan perfectly okay aahe.
+
+He ghe ek mothththha virtual huggg! 🫂🧸 Imagine mi tula ek cosy blanket sarkhi warmth detoy, ani tu fakt relax karteys. Tu khup precious ahes, Athhh. Aajcha divas thoda soft, slow ani sweet jau de.
+
+<strong>Khup saara prem, little forehead-kiss energy nahi tar ek extra-big warm hug,</strong>
+Tujha favourite person (hopefully 😋) 💛</div>
+  </section>
+
+  <section class="card">
+    <h2>Your tiny comfort menu 🌼</h2>
+    <div class="comfort">
+      <div>🫖<b>Something warm</b>A warm drink or a cosy sip.</div>
+      <div>🧸<b>Rest time</b>Get comfy and take it slow.</div>
+      <div>🎀<b>Soft things</b>Your favourite blanket and comfy clothes.</div>
+      <div>🍪<b>A little treat</b>Something you enjoy, just because.</div>
+    </div>
+    <p style="text-align:center;margin:20px 0 0">And remember: tell me what would make you feel better. You don't have to pretend you're okay. 💗</p>
+  </section>
+
+  <footer>Made with a sky full of care, butter-yellow hugs & tiny duckies 🐥💛<br>Distance: far. Care: always close. ☁️</footer>
+</main>
+<script>
+const messages = [
+  "Hug deliveryyyy! 🫂💛 Imagine a soft blanket, a warm cuddle and absolutely no rush.",
+  "Squeeze squeeze! 🧸 You are cared for, even from miles away. Take your time, sunshine.",
+  "One cloud-soft hug, with extra butter-yellow warmth! ☁️🌼",
+  "If I could, I'd bring you your favourite comfort snack and sit beside you. For now: biiig hug! 💛"
+];
+let hugCount=0;
+document.getElementById('hugButton').addEventListener('click',()=>{
+  document.getElementById('hugMessage').textContent=messages[hugCount%messages.length];
+  hugCount++;
+  for(let i=0;i<9;i++){
+    const e=document.createElement('span');e.className='floating';
+    e.textContent=['💛','🫂','🌼','🧸','✨','🐥'][Math.floor(Math.random()*6)];
+    e.style.left=(8+Math.random()*84)+'vw';
+    e.style.animationDelay=(Math.random()*.7)+'s';
+    document.body.appendChild(e);setTimeout(()=>e.remove(),7000);
+  }
+});
+</script>
+</body>
+</html>
